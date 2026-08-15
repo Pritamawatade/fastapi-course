@@ -1,0 +1,6 @@
+.sentry-native
+.venv
+__pycache__
+.vscode
+.python-version     
+uv.lock
